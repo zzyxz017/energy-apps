@@ -2,7 +2,8 @@ name: "Energy Stats Collector"
 slug: "energy_stats"
 description: "Local energy kWh/cost collector: samples HA power sensors, integrates to kWh, SQLite + HTTP :18801"
 version: "1.0.0"
-arch: ["amd64"]
-startup: services
-boot: auto
+arch:
+  - amd64
+init: false
+image: ghcr.io/zzyxz017/energy-stats-{arch}
 host_network: true

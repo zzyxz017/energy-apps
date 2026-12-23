@@ -6,5 +6,4 @@ version: "1.0.0"
 arch:
   - amd64
 init: false
-image: ghcr.io/zzyxz017/energy-stats-{arch}
 host_network: true
